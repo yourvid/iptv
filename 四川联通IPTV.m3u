@@ -193,6 +193,21 @@ http://192.168.5.2:5140/rtp/239.0.0.216:5140
 #EXTINF:-1 tvg-id="山东卫视超高清 4K50P" tvg-name="山东卫视" group-title="超高清频道",山东卫视超高清 4K50P
 http://192.168.5.2:5140/rtp/239.0.0.208:5140
 
+#EXTINF:-1 tvg-id="贵州卫视超高清 4K50P" tvg-name="贵州卫视" group-title="超高清频道",贵州卫视超高清 4K50P
+http://192.168.5.2:5140/rtp/239.0.0.219:5140
+
+#EXTINF:-1 tvg-id="辽宁卫视超高清 4K50P" tvg-name="辽宁卫视" group-title="超高清频道",辽宁卫视超高清 4K50P
+http://192.168.5.2:5140/rtp/239.0.0.220:5140
+
+#EXTINF:-1 tvg-id="重庆卫视超高清 4K50P" tvg-name="重庆卫视" group-title="超高清频道",重庆卫视超高清 4K50P
+http://192.168.5.2:5140/rtp/239.0.0.221:5140
+
+#EXTINF:-1 tvg-id="江西卫视超高清 4K50P" tvg-name="江西卫视" group-title="超高清频道",江西卫视超高清 4K50P
+http://192.168.5.2:5140/rtp/239.0.0.222:5140
+
+#EXTINF:-1 tvg-id="天津卫视超高清 4K50P" tvg-name="天津卫视" group-title="超高清频道",天津卫视超高清 4K50P
+http://192.168.5.2:5140/rtp/239.0.0.223:5140
+
 #EXTINF:-1 tvg-id="CCTV4K 50P" tvg-name="CCTV4K" group-title="超高清频道",CCTV4K 50P
 http://192.168.5.2:5140/rtp/239.0.0.214:5140
 
