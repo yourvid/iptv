@@ -1,0 +1,6 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="CCTV-1高清" tvg-name="CCTV-1高清" group-title="央视频道",CCTV-1高清
+http://192.168.5.2:5140/rtp/239.11.0.65:5140
+
+#EXTINF:-1 tvg-id="CCTV-2高清" tvg-name="CCTV-2高清" group-title="央视频道",CCTV-2高清
+http://192.168.5.2:5140/rtp/239.11.0.108:5140
