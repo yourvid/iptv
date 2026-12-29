@@ -320,9 +320,6 @@ http://192.168.5.2:5140/rtp/239.10.0.94:5140
 #EXTINF:-1 tvg-id="深圳卫视4K" tvg-name="深圳卫视" group-title="4K频道",深圳卫视4K 25P
 http://192.168.5.2:5140/rtp/239.10.0.93:5140
 
-#EXTINF:-1 tvg-id="CCTV4K 25P" tvg-name="CCTV4K" group-title="4K频道",CCTV4K 25P
-http://192.168.5.2:5140/rtp/239.11.0.61:5140
-
 #EXTINF:-1 tvg-id="四川卫视4K 25P" tvg-name="四川卫视" group-title="4K频道",四川卫视4K 25P
 http://192.168.5.2:5140/rtp/239.11.0.43:5140
 
@@ -341,12 +338,6 @@ http://192.168.5.2:5140/rtp/239.11.0.90:5140
 #EXTINF:-1 tvg-id="山东卫视4K 25P" tvg-name="山东卫视" group-title="4K频道",山东卫视4K 25P
 http://192.168.5.2:5140/rtp/239.11.0.91:5140
 
-#EXTINF:-1 tvg-id="天津卫视4K 25P" tvg-name="天津卫视" group-title="4K频道",天津卫视4K 25P
-http://192.168.5.2:5140/rtp/239.11.0.99:5140
-
-#EXTINF:-1 tvg-id="江西卫视4K 25P" tvg-name="江西卫视" group-title="4K频道",江西卫视4K 25P
-http://192.168.5.2:5140/rtp/239.11.0.98:5140
-
 #EXTINF:-1 tvg-id="贵州卫视4K 25P" tvg-name="贵州卫视" group-title="4K频道",贵州卫视4K 25P
 http://192.168.5.2:5140/rtp/239.11.0.85:5140
 
@@ -356,20 +347,32 @@ http://192.168.5.2:5140/rtp/239.11.0.86:5140
 #EXTINF:-1 tvg-id="重庆卫视4K 25P" tvg-name="重庆卫视" group-title="4K频道",重庆卫视4K 25P
 http://192.168.5.2:5140/rtp/239.11.0.97:5140
 
+#EXTINF:-1 tvg-id="江西卫视4K 25P" tvg-name="江西卫视" group-title="4K频道",江西卫视4K 25P
+http://192.168.5.2:5140/rtp/239.11.0.98:5140
+
+#EXTINF:-1 tvg-id="天津卫视4K 25P" tvg-name="天津卫视" group-title="4K频道",天津卫视4K 25P
+http://192.168.5.2:5140/rtp/239.11.0.99:5140
+
+#EXTINF:-1 tvg-id="CCTV4K 25P" tvg-name="CCTV4K" group-title="4K频道",CCTV4K 25P
+http://192.168.5.2:5140/rtp/239.11.0.61:5140
+
 #EXTINF:-1 tvg-id="华数4K 25P" tvg-name="华数4K" group-title="4K频道",华数4K 25P
 http://192.168.5.2:5140/rtp/239.11.0.120:5140
 
+#EXTINF:-1 tvg-id="贵州卫视4K 50P" tvg-name="贵州卫视" group-title="4K频道",贵州卫视4K 50P
+http://192.168.5.2:5140/rtp/239.11.0.92:5140
+
 #EXTINF:-1 tvg-id="辽宁卫视4K 50P" tvg-name="辽宁卫视" group-title="4K频道",辽宁卫视4K 50P
 http://192.168.5.2:5140/rtp/239.11.0.93:5140
+
+#EXTINF:-1 tvg-id="重庆卫视4K 50P" tvg-name="重庆卫视" group-title="4K频道",重庆卫视4K 50P
+http://192.168.5.2:5140/rtp/239.11.0.94:5140
 
 #EXTINF:-1 tvg-id="江西卫视4K 50P" tvg-name="江西卫视" group-title="4K频道",江西卫视4K 50P
 http://192.168.5.2:5140/rtp/239.11.0.95:5140
 
 #EXTINF:-1 tvg-id="天津卫视4K 50P" tvg-name="天津卫视" group-title="4K频道",天津卫视4K 50P
 http://192.168.5.2:5140/rtp/239.11.0.96:5140
-
-#EXTINF:-1 tvg-id="贵州卫视4K 50P" tvg-name="贵州卫视" group-title="4K频道",贵州卫视4K 50P
-http://192.168.5.2:5140/rtp/239.11.0.92:5140
 
 #EXTINF:-1 tvg-id="华数1" tvg-name="华数1" group-title="华数",华数1
 http://192.168.5.2:5140/rtp/239.10.0.121:5140
@@ -508,9 +511,6 @@ http://192.168.5.2:5140/rtp/239.10.0.235:5140
 
 #EXTINF:-1 tvg-id="咪视界32" tvg-name="咪视界32" group-title="咪视界",咪视界32
 http://192.168.5.2:5140/rtp/239.10.0.236:5140
-
-#EXTINF:-1 tvg-id="咪视界34" tvg-name="咪视界34" group-title="咪视界",咪视界34
-http://192.168.5.2:5140/rtp/239.11.0.94:5140
 
 #EXTINF:-1 tvg-id="达州新闻综合" tvg-name="达州新闻综合" group-title="地市频道",达州新闻综合
 http://192.168.5.2:5140/rtp/239.10.0.54:5140
