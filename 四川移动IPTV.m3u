@@ -49,9 +49,6 @@ http://192.168.5.2:5140/rtp/239.11.0.114:5140
 #EXTINF:-1 tvg-id="CCTV-15高清" tvg-name="CCTV-15高清" group-title="央视频道",CCTV-15高清
 http://192.168.5.2:5140/rtp/239.11.0.26:5140
 
-#EXTINF:-1 tvg-id="CCTV-16高清" tvg-name="CCTV-16高清" group-title="央视频道",CCTV-16高清
-http://192.168.5.2:5140/rtp/239.11.0.67:5140
-
 #EXTINF:-1 tvg-id="CCTV-17高清" tvg-name="CCTV-17高清" group-title="央视频道",CCTV-17高清
 http://192.168.5.2:5140/rtp/239.11.0.107:5140
 
@@ -355,6 +352,9 @@ http://192.168.5.2:5140/rtp/239.11.0.99:5140
 
 #EXTINF:-1 tvg-id="CCTV4K 25P" tvg-name="CCTV4K" group-title="4K频道",CCTV4K 25P
 http://192.168.5.2:5140/rtp/239.11.0.61:5140
+
+#EXTINF:-1 tvg-id="CCTV-16 4K25P" tvg-name="CCTV-16" group-title="4K频道",CCTV-16 4K25P
+http://192.168.5.2:5140/rtp/239.11.0.67:5140
 
 #EXTINF:-1 tvg-id="华数4K 25P" tvg-name="华数4K" group-title="4K频道",华数4K 25P
 http://192.168.5.2:5140/rtp/239.11.0.120:5140
