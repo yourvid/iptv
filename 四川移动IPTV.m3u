@@ -74,11 +74,11 @@ http://192.168.5.2:5140/rtp/239.11.0.81:5140
 #EXTINF:-1 tvg-id="CGTN-俄语高清" tvg-name="CGTN-俄语高清" group-title="央视频道",CGTN-俄语高清
 http://192.168.5.2:5140/rtp/239.11.0.82:5140
 
+#EXTINF:-1 tvg-id="CCTV-1高清" tvg-name="CCTV-1高清" group-title="央视网",CCTV-1高清
+http://192.168.5.2:5140/rtp/239.10.0.186:5140
+
 #EXTINF:-1 tvg-id="CCTV-4高清" tvg-name="CCTV-4高清" group-title="央视网",CCTV-4高清
 http://192.168.5.2:5140/rtp/239.10.0.190:5140
-
-#EXTINF:-1 tvg-id="CCTV-10高清" tvg-name="CCTV-10高清" group-title="央视网",CCTV-10高清
-http://192.168.5.2:5140/rtp/239.10.0.186:5140
 
 #EXTINF:-1 tvg-id="CCTV-11高清" tvg-name="CCTV-11高清" group-title="央视网",CCTV-11高清
 http://192.168.5.2:5140/rtp/239.10.0.150:5140
