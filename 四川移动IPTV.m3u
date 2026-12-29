@@ -1,161 +1,174 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" group-title="央视频道",CCTV-1
+#EXTINF:-1 tvg-id="CCTV-1高清" tvg-name="CCTV-1高清" group-title="央视频道",CCTV-1高清
 http://192.168.5.2:5140/rtp/239.11.0.65:5140
+http://192.168.5.2:5140/rtp/239.11.0.69:5140
+http://192.168.5.2:5140/rtp/239.10.0.151:5140
 
-#EXTINF:-1 tvg-id="CCTV-2" tvg-name="CCTV-2" group-title="央视频道",CCTV-2
+#EXTINF:-1 tvg-id="CCTV-2高清" tvg-name="CCTV-2高清" group-title="央视频道",CCTV-2高清
 http://192.168.5.2:5140/rtp/239.11.0.108:5140
 
-#EXTINF:-1 tvg-id="CCTV-3" tvg-name="CCTV-3" group-title="央视频道",CCTV-3
+#EXTINF:-1 tvg-id="CCTV-3高清" tvg-name="CCTV-3高清" group-title="央视频道",CCTV-3高清
 http://192.168.5.2:5140/rtp/239.11.0.101:5140
 
-#EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-4" group-title="央视频道",CCTV-4
+#EXTINF:-1 tvg-id="CCTV-4高清" tvg-name="CCTV-4高清" group-title="央视频道",CCTV-4高清
 http://192.168.5.2:5140/rtp/239.11.0.109:5140
 
-#EXTINF:-1 tvg-id="CCTV-5" tvg-name="CCTV-5" group-title="央视频道",CCTV-5
+#EXTINF:-1 tvg-id="CCTV-5高清" tvg-name="CCTV-5高清" group-title="央视频道",CCTV-5高清
 http://192.168.5.2:5140/rtp/239.11.0.100:5140
 
-#EXTINF:-1 tvg-id="CCTV-5+" tvg-name="CCTV-5+" group-title="央视频道",CCTV-5+
+#EXTINF:-1 tvg-id="CCTV-5+高清" tvg-name="CCTV-5+高清" group-title="央视频道",CCTV-5+高清
 http://192.168.5.2:5140/rtp/239.11.0.241:5140
 
-#EXTINF:-1 tvg-id="CCTV-6" tvg-name="CCTV-6" group-title="央视频道",CCTV-6
+#EXTINF:-1 tvg-id="CCTV-6高清" tvg-name="CCTV-6高清" group-title="央视频道",CCTV-6高清
 http://192.168.5.2:5140/rtp/239.11.0.102:5140
 
-#EXTINF:-1 tvg-id="CCTV-7" tvg-name="CCTV-7" group-title="央视频道",CCTV-7
+#EXTINF:-1 tvg-id="CCTV-7高清" tvg-name="CCTV-7高清" group-title="央视频道",CCTV-7高清
 http://192.168.5.2:5140/rtp/239.11.0.110:5140
 
-#EXTINF:-1 tvg-id="CCTV-8" tvg-name="CCTV-8" group-title="央视频道",CCTV-8
+#EXTINF:-1 tvg-id="CCTV-8高清" tvg-name="CCTV-8高清" group-title="央视频道",CCTV-8高清
 http://192.168.5.2:5140/rtp/239.11.0.103:5140
 
-#EXTINF:-1 tvg-id="CCTV-9" tvg-name="CCTV-9" group-title="央视频道",CCTV-9
+#EXTINF:-1 tvg-id="CCTV-9高清" tvg-name="CCTV-9高清" group-title="央视频道",CCTV-9高清
 http://192.168.5.2:5140/rtp/239.11.0.111:5140
 
-#EXTINF:-1 tvg-id="CCTV-10" tvg-name="CCTV-10" group-title="央视频道",CCTV-10
+#EXTINF:-1 tvg-id="CCTV-10高清" tvg-name="CCTV-10高清" group-title="央视频道",CCTV-10高清
 http://192.168.5.2:5140/rtp/239.11.0.112:5140
 
-#EXTINF:-1 tvg-id="CCTV-11" tvg-name="CCTV-11" group-title="央视频道",CCTV-11
+#EXTINF:-1 tvg-id="CCTV-11高清" tvg-name="CCTV-11高清" group-title="央视频道",CCTV-11高清
 http://192.168.5.2:5140/rtp/239.11.0.22:5140
 
-#EXTINF:-1 tvg-id="CCTV-12" tvg-name="CCTV-12" group-title="央视频道",CCTV-12
+#EXTINF:-1 tvg-id="CCTV-12高清" tvg-name="CCTV-12高清" group-title="央视频道",CCTV-12高清
 http://192.168.5.2:5140/rtp/239.11.0.113:5140
 
-#EXTINF:-1 tvg-id="CCTV-13" tvg-name="CCTV-13" group-title="央视频道",CCTV-13
+#EXTINF:-1 tvg-id="CCTV-13高清" tvg-name="CCTV-13高清" group-title="央视频道",CCTV-13高清
 http://192.168.5.2:5140/rtp/239.11.0.24:5140
 
-#EXTINF:-1 tvg-id="CCTV-14" tvg-name="CCTV-14" group-title="央视频道",CCTV-14
+#EXTINF:-1 tvg-id="CCTV-14高清" tvg-name="CCTV-14高清" group-title="央视频道",CCTV-14高清
 http://192.168.5.2:5140/rtp/239.11.0.114:5140
 
-#EXTINF:-1 tvg-id="CCTV-15" tvg-name="CCTV-15" group-title="央视频道",CCTV-15
+#EXTINF:-1 tvg-id="CCTV-15高清" tvg-name="CCTV-15高清" group-title="央视频道",CCTV-15高清
 http://192.168.5.2:5140/rtp/239.11.0.26:5140
 
-#EXTINF:-1 tvg-id="CCTV-16" tvg-name="CCTV-16" group-title="央视频道",CCTV-16
+#EXTINF:-1 tvg-id="CCTV-16高清" tvg-name="CCTV-16高清" group-title="央视频道",CCTV-16高清
 http://192.168.5.2:5140/rtp/239.11.0.67:5140
 
-#EXTINF:-1 tvg-id="CCTV-17" tvg-name="CCTV-17" group-title="央视频道",CCTV-17
+#EXTINF:-1 tvg-id="CCTV-17高清" tvg-name="CCTV-17高清" group-title="央视频道",CCTV-17高清
 http://192.168.5.2:5140/rtp/239.11.0.107:5140
 
-#EXTINF:-1 tvg-id="CGTN-纪录" tvg-name="CGTN-纪录" group-title="央视频道",CGTN-纪录
+#EXTINF:-1 tvg-id="CCTV-1标清" tvg-name="CCTV-1标清" group-title="央视频道",CCTV-1标清
+http://192.168.5.2:5140/rtp/239.10.0.245:5140
+http://192.168.5.2:5140/rtp/239.11.0.130:5140
+
+#EXTINF:-1 tvg-id="CGTN-纪录高清" tvg-name="CGTN-纪录高清" group-title="央视频道",CGTN-纪录高清
 http://192.168.5.2:5140/rtp/239.11.0.138:5140
 
-#EXTINF:-1 tvg-id="CGTN-英文" tvg-name="CGTN-英文" group-title="央视频道",CGTN-英文
+#EXTINF:-1 tvg-id="CGTN-英文高清" tvg-name="CGTN-英文高清" group-title="央视频道",CGTN-英文高清
 http://192.168.5.2:5140/rtp/239.11.0.245:5140
 
-#EXTINF:-1 tvg-id="CGTN-西班牙语" tvg-name="CGTN-西班牙语" group-title="央视频道",CGTN-西班牙语
+#EXTINF:-1 tvg-id="CGTN-西班牙语高清" tvg-name="CGTN-西班牙语高清" group-title="央视频道",CGTN-西班牙语高清
 http://192.168.5.2:5140/rtp/239.11.0.79:5140
 
-#EXTINF:-1 tvg-id="CGTN-法语" tvg-name="CGTN-法语" group-title="央视频道",CGTN-法语
+#EXTINF:-1 tvg-id="CGTN-法语高清" tvg-name="CGTN-法语高清" group-title="央视频道",CGTN-法语高清
 http://192.168.5.2:5140/rtp/239.11.0.80:5140
 
-#EXTINF:-1 tvg-id="CGTN-阿拉伯语" tvg-name="CGTN-阿拉伯语" group-title="央视频道",CGTN-阿拉伯语
+#EXTINF:-1 tvg-id="CGTN-阿拉伯语高清" tvg-name="CGTN-阿拉伯语高清" group-title="央视频道",CGTN-阿拉伯语高清
 http://192.168.5.2:5140/rtp/239.11.0.81:5140
 
-#EXTINF:-1 tvg-id="CGTN-俄语" tvg-name="CGTN-俄语" group-title="央视频道",CGTN-俄语
+#EXTINF:-1 tvg-id="CGTN-俄语高清" tvg-name="CGTN-俄语高清" group-title="央视频道",CGTN-俄语高清
 http://192.168.5.2:5140/rtp/239.11.0.82:5140
 
-#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" group-title="卫视频道",四川卫视
+#EXTINF:-1 tvg-id="CCTV-4高清" tvg-name="CCTV-4高清" group-title="央视网",CCTV-4高清
+http://192.168.5.2:5140/rtp/239.10.0.190:5140
+
+#EXTINF:-1 tvg-id="CCTV-10高清" tvg-name="CCTV-10高清" group-title="央视网",CCTV-10高清
+http://192.168.5.2:5140/rtp/239.10.0.186:5140
+
+#EXTINF:-1 tvg-id="CCTV-11高清" tvg-name="CCTV-11高清" group-title="央视网",CCTV-11高清
+http://192.168.5.2:5140/rtp/239.10.0.150:5140
+
+#EXTINF:-1 tvg-id="四川卫视高清" tvg-name="四川卫视高清" group-title="卫视频道",四川卫视高清
 http://192.168.5.2:5140/rtp/239.11.0.78:5140
 
-#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" group-title="卫视频道",浙江卫视
+#EXTINF:-1 tvg-id="浙江卫视高清" tvg-name="浙江卫视高清" group-title="卫视频道",浙江卫视高清
 http://192.168.5.2:5140/rtp/239.11.0.70:5140
 
-#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" group-title="卫视频道",江苏卫视
+#EXTINF:-1 tvg-id="江苏卫视高清" tvg-name="江苏卫视高清" group-title="卫视频道",江苏卫视高清
 http://192.168.5.2:5140/rtp/239.11.0.76:5140
 
-#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" group-title="卫视频道",湖南卫视
+#EXTINF:-1 tvg-id="湖南卫视高清" tvg-name="湖南卫视高清" group-title="卫视频道",湖南卫视高清
 http://192.168.5.2:5140/rtp/239.11.0.119:5140
 
-#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" group-title="卫视频道",北京卫视
+#EXTINF:-1 tvg-id="北京卫视高清" tvg-name="北京卫视高清" group-title="卫视频道",北京卫视高清
 http://192.168.5.2:5140/rtp/239.11.0.121:5140
 
-#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" group-title="卫视频道",江西卫视
+#EXTINF:-1 tvg-id="江西卫视高清" tvg-name="江西卫视高清" group-title="卫视频道",江西卫视高清
 http://192.168.5.2:5140/rtp/239.11.0.42:5140
 
-#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" group-title="卫视频道",广东卫视
+#EXTINF:-1 tvg-id="广东卫视高清" tvg-name="广东卫视高清" group-title="卫视频道",广东卫视高清
 http://192.168.5.2:5140/rtp/239.11.0.115:5140
 
 #EXTINF:-1 tvg-id="深圳卫视高清" tvg-name="深圳卫视高清" group-title="卫视频道",深圳卫视高清
 http://192.168.5.2:5140/rtp/239.11.0.71:5140
 
-#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" group-title="卫视频道",东方卫视
+#EXTINF:-1 tvg-id="东方卫视高清" tvg-name="东方卫视高清" group-title="卫视频道",东方卫视高清
 http://192.168.5.2:5140/rtp/239.11.0.68:5140
 
-#EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" group-title="卫视频道",海南卫视
+#EXTINF:-1 tvg-id="海南卫视高清" tvg-name="海南卫视高清" group-title="卫视频道",海南卫视高清
 http://192.168.5.2:5140/rtp/239.11.0.193:5140
 
-#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" group-title="卫视频道",天津卫视
+#EXTINF:-1 tvg-id="天津卫视高清" tvg-name="天津卫视高清" group-title="卫视频道",天津卫视高清
 http://192.168.5.2:5140/rtp/239.11.0.123:5140
 
-#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" group-title="卫视频道",重庆卫视
+#EXTINF:-1 tvg-id="重庆卫视高清" tvg-name="重庆卫视高清" group-title="卫视频道",重庆卫视高清
 http://192.168.5.2:5140/rtp/239.11.0.116:5140
 
-#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" group-title="卫视频道",辽宁卫视
+#EXTINF:-1 tvg-id="辽宁卫视高清" tvg-name="辽宁卫视高清" group-title="卫视频道",辽宁卫视高清
 http://192.168.5.2:5140/rtp/239.11.0.118:5140
 
-#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" group-title="卫视频道",东南卫视
+#EXTINF:-1 tvg-id="东南卫视高清" tvg-name="东南卫视高清" group-title="卫视频道",东南卫视高清
 http://192.168.5.2:5140/rtp/239.11.0.41:5140
 
-#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" group-title="卫视频道",广西卫视
+#EXTINF:-1 tvg-id="广西卫视高清" tvg-name="广西卫视高清" group-title="卫视频道",广西卫视高清
 http://192.168.5.2:5140/rtp/239.11.0.48:5140
 
-#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" group-title="卫视频道",河北卫视
+#EXTINF:-1 tvg-id="河北卫视高清" tvg-name="河北卫视高清" group-title="卫视频道",河北卫视高清
 http://192.168.5.2:5140/rtp/239.11.0.31:5140
 
-#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" group-title="卫视频道",山西卫视
-http://192.168.5.2:5140/rtp/239.11.0.32:5140
 
-#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" group-title="卫视频道",陕西卫视
+
+#EXTINF:-1 tvg-id="陕西卫视高清" tvg-name="陕西卫视高清" group-title="卫视频道",陕西卫视高清
 http://192.168.5.2:5140/rtp/239.11.0.54:5140
 
-#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" group-title="卫视频道",贵州卫视
+#EXTINF:-1 tvg-id="贵州卫视高清" tvg-name="贵州卫视高清" group-title="卫视频道",贵州卫视高清
 http://192.168.5.2:5140/rtp/239.11.0.51:5140
 
-#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" group-title="卫视频道",湖北卫视
+#EXTINF:-1 tvg-id="湖北卫视高清" tvg-name="湖北卫视高清" group-title="卫视频道",湖北卫视高清
 http://192.168.5.2:5140/rtp/239.11.0.74:5140
 
-#EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" group-title="卫视频道",青海卫视
-http://192.168.5.2:5140/rtp/239.11.0.56:5140
 
-#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" group-title="卫视频道",河南卫视
+
+#EXTINF:-1 tvg-id="河南卫视高清" tvg-name="河南卫视高清" group-title="卫视频道",河南卫视高清
 http://192.168.5.2:5140/rtp/239.11.0.44:5140
 
-#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" group-title="卫视频道",山东卫视
+#EXTINF:-1 tvg-id="山东卫视高清" tvg-name="山东卫视高清" group-title="卫视频道",山东卫视高清
 http://192.168.5.2:5140/rtp/239.11.0.73:5140
 
-#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" group-title="卫视频道",安徽卫视
+#EXTINF:-1 tvg-id="安徽卫视高清" tvg-name="安徽卫视高清" group-title="卫视频道",安徽卫视高清
 http://192.168.5.2:5140/rtp/239.11.0.117:5140
 
 #EXTINF:-1 tvg-id="宁夏卫视高清" tvg-name="宁夏卫视高清" group-title="卫视频道",宁夏卫视高清
 http://192.168.5.2:5140/rtp/239.11.0.57:5140
 
-#EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" group-title="卫视频道",甘肃卫视
+#EXTINF:-1 tvg-id="甘肃卫视高清" tvg-name="甘肃卫视高清" group-title="卫视频道",甘肃卫视高清
 http://192.168.5.2:5140/rtp/239.11.0.55:5140
 
 #EXTINF:-1 tvg-id="西藏卫视高清" tvg-name="西藏卫视高清" group-title="卫视频道",西藏卫视高清
 http://192.168.5.2:5140/rtp/239.11.0.53:5140
 
-#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" group-title="卫视频道",内蒙古卫视
+#EXTINF:-1 tvg-id="内蒙古卫视高清" tvg-name="内蒙古卫视高清" group-title="卫视频道",内蒙古卫视高清
 http://192.168.5.2:5140/rtp/239.11.0.33:5140
 
-#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" group-title="卫视频道",吉林卫视
+#EXTINF:-1 tvg-id="吉林卫视高清" tvg-name="吉林卫视高清" group-title="卫视频道",吉林卫视高清
 http://192.168.5.2:5140/rtp/239.11.0.35:5140
 
 #EXTINF:-1 tvg-id="新疆卫视高清" tvg-name="新疆卫视高清" group-title="卫视频道",新疆卫视高清
@@ -164,22 +177,28 @@ http://192.168.5.2:5140/rtp/239.11.0.58:5140
 #EXTINF:-1 tvg-id="兵团卫视高清" tvg-name="兵团卫视高清" group-title="卫视频道",兵团卫视高清
 http://192.168.5.2:5140/rtp/239.11.0.204:5140
 
-#EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" group-title="卫视频道",云南卫视
+#EXTINF:-1 tvg-id="云南卫视高清" tvg-name="云南卫视高清" group-title="卫视频道",云南卫视高清
 http://192.168.5.2:5140/rtp/239.11.0.52:5140
 
-#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" group-title="卫视频道",黑龙江卫视
+#EXTINF:-1 tvg-id="黑龙江卫视高清" tvg-name="黑龙江卫视高清" group-title="卫视频道",黑龙江卫视高清
 http://192.168.5.2:5140/rtp/239.11.0.36:5140
 
-#EXTINF:-1 tvg-id="延边卫视" tvg-name="延边卫视" group-title="卫视频道",延边卫视
-http://192.168.5.2:5140/rtp/239.11.0.206:5140
-
-#EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" group-title="卫视频道",厦门卫视
+#EXTINF:-1 tvg-id="厦门卫视高清" tvg-name="厦门卫视高清" group-title="卫视频道",厦门卫视高清
 http://192.168.5.2:5140/rtp/239.11.0.83:5140
 
-#EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" group-title="卫视频道",三沙卫视
+#EXTINF:-1 tvg-id="延边卫视标清" tvg-name="延边卫视标清" group-title="卫视频道",延边卫视标清
+http://192.168.5.2:5140/rtp/239.11.0.206:5140
+
+#EXTINF:-1 tvg-id="山西卫视标清" tvg-name="山西卫视标清" group-title="卫视频道",山西卫视标清
+http://192.168.5.2:5140/rtp/239.11.0.32:5140
+
+#EXTINF:-1 tvg-id="青海卫视标清" tvg-name="青海卫视标清" group-title="卫视频道",青海卫视标清
+http://192.168.5.2:5140/rtp/239.11.0.56:5140
+
+#EXTINF:-1 tvg-id="三沙卫视标清" tvg-name="三沙卫视标清" group-title="卫视频道",三沙卫视标清
 http://192.168.5.2:5140/rtp/239.11.0.84:5140
 
-#EXTINF:-1 tvg-id="安多卫视" tvg-name="安多卫视" group-title="卫视频道",安多卫视
+#EXTINF:-1 tvg-id="安多卫视标清" tvg-name="安多卫视标清" group-title="卫视频道",安多卫视标清
 http://192.168.5.2:5140/rtp/239.11.0.124:5140
 
 #EXTINF:-1 tvg-id="四川经济" tvg-name="四川经济" group-title="四川频道",四川经济
@@ -303,38 +322,204 @@ http://192.168.5.2:5140/rtp/239.10.0.93:5140
 #EXTINF:-1 tvg-id="CCTV-4K" tvg-name="CCTV-4K" group-title="4K频道",CCTV-4K
 http://192.168.5.2:5140/rtp/239.11.0.61:5140
 
-#EXTINF:-1 tvg-id="四川卫视4K" tvg-name="四川卫视4K" group-title="4K频道",四川卫视4K
+#EXTINF:-1 tvg-id="四川卫视4K 25P" tvg-name="四川卫视" group-title="4K频道",四川卫视4K 25P
 http://192.168.5.2:5140/rtp/239.11.0.43:5140
 
-#EXTINF:-1 tvg-id="湖南卫视4K" tvg-name="湖南卫视4K" group-title="4K频道",湖南卫视4K
+#EXTINF:-1 tvg-id="湖南卫视4K 25P" tvg-name="湖南卫视" group-title="4K频道",湖南卫视4K 25P
 http://192.168.5.2:5140/rtp/239.11.0.87:5140
 
-#EXTINF:-1 tvg-id="江苏卫视4K" tvg-name="江苏卫视4K" group-title="4K频道",江苏卫视4K
+#EXTINF:-1 tvg-id="江苏卫视4K 25P" tvg-name="江苏卫视" group-title="4K频道",江苏卫视4K 25P
 http://192.168.5.2:5140/rtp/239.11.0.88:5140
 
-#EXTINF:-1 tvg-id="浙江卫视4K" tvg-name="浙江卫视4K" group-title="4K频道",浙江卫视4K
+#EXTINF:-1 tvg-id="浙江卫视4K 25P" tvg-name="浙江卫视" group-title="4K频道",浙江卫视4K 25P
 http://192.168.5.2:5140/rtp/239.11.0.89:5140
 
-#EXTINF:-1 tvg-id="东方卫视4K" tvg-name="东方卫视4K" group-title="4K频道",东方卫视4K
+#EXTINF:-1 tvg-id="东方卫视4K 25P" tvg-name="东方卫视" group-title="4K频道",东方卫视4K 25P
 http://192.168.5.2:5140/rtp/239.11.0.90:5140
 
-#EXTINF:-1 tvg-id="山东卫视4K" tvg-name="山东卫视4K" group-title="4K频道",山东卫视4K
+#EXTINF:-1 tvg-id="山东卫视4K 25P" tvg-name="山东卫视" group-title="4K频道",山东卫视4K 25P
 http://192.168.5.2:5140/rtp/239.11.0.91:5140
 
-#EXTINF:-1 tvg-id="天津卫视4K" tvg-name="天津卫视4K" group-title="4K频道",天津卫视4K
+#EXTINF:-1 tvg-id="天津卫视4K 25P" tvg-name="天津卫视" group-title="4K频道",天津卫视4K 25P
 http://192.168.5.2:5140/rtp/239.11.0.99:5140
 
-#EXTINF:-1 tvg-id="江西卫视4K" tvg-name="江西卫视4K" group-title="4K频道",江西卫视4K
+#EXTINF:-1 tvg-id="江西卫视4K 25P" tvg-name="江西卫视" group-title="4K频道",江西卫视4K 25P
 http://192.168.5.2:5140/rtp/239.11.0.98:5140
 
-#EXTINF:-1 tvg-id="贵州卫视4K" tvg-name="贵州卫视4K" group-title="4K频道",贵州卫视4K
+#EXTINF:-1 tvg-id="贵州卫视4K 25P" tvg-name="贵州卫视" group-title="4K频道",贵州卫视4K 25P
 http://192.168.5.2:5140/rtp/239.11.0.85:5140
 
-#EXTINF:-1 tvg-id="辽宁卫视4K" tvg-name="辽宁卫视4K" group-title="4K频道",辽宁卫视4K
+#EXTINF:-1 tvg-id="辽宁卫视4K 25P" tvg-name="辽宁卫视" group-title="4K频道",辽宁卫视4K 25P
 http://192.168.5.2:5140/rtp/239.11.0.86:5140
 
-#EXTINF:-1 tvg-id="重庆卫视4K" tvg-name="重庆卫视4K" group-title="4K频道",重庆卫视4K
+#EXTINF:-1 tvg-id="重庆卫视4K 25P" tvg-name="重庆卫视" group-title="4K频道",重庆卫视4K 25P
 http://192.168.5.2:5140/rtp/239.11.0.97:5140
+
+#EXTINF:-1 tvg-id="华数4K 25P" tvg-name="华数4K" group-title="4K频道",华数4K 25P
+http://192.168.5.2:5140/rtp/239.11.0.120:5140
+
+#EXTINF:-1 tvg-id="江西卫视4K 50P" tvg-name="江西卫视" group-title="4K频道",江西卫视4K 50P
+http://192.168.5.2:5140/rtp/239.11.0.95:5140
+
+#EXTINF:-1 tvg-id="天津卫视4K 50P" tvg-name="天津卫视" group-title="4K频道",天津卫视4K 50P
+http://192.168.5.2:5140/rtp/239.11.0.96:5140
+
+#EXTINF:-1 tvg-id="重庆卫视4K 50P" tvg-name="重庆卫视" group-title="4K频道",重庆卫视4K 50P
+http://192.168.5.2:5140/rtp/239.10.0.40:5140
+
+#EXTINF:-1 tvg-id="CCTV-8K" tvg-name="CCTV-8K" group-title="8K频道",CCTV-8K
+http://192.168.5.2:5140/rtp/239.10.0.134:5140
+
+#EXTINF:-1 tvg-id="金鹰纪实" tvg-name="金鹰纪实" group-title="纪录片频道",金鹰纪实
+http://192.168.5.2:5140/rtp/239.10.0.193:5140
+
+#EXTINF:-1 tvg-id="求索纪录" tvg-name="求索纪录" group-title="纪录片频道",求索纪录
+http://192.168.5.2:5140/rtp/239.10.0.221:5140
+
+#EXTINF:-1 tvg-id="华数1" tvg-name="华数1" group-title="华数",华数1
+http://192.168.5.2:5140/rtp/239.10.0.121:5140
+
+#EXTINF:-1 tvg-id="华数2" tvg-name="华数2" group-title="华数",华数2
+http://192.168.5.2:5140/rtp/239.10.0.122:5140
+
+#EXTINF:-1 tvg-id="华数3" tvg-name="华数3" group-title="华数",华数3
+http://192.168.5.2:5140/rtp/239.10.0.123:5140
+
+#EXTINF:-1 tvg-id="华数4" tvg-name="华数4" group-title="华数",华数4
+http://192.168.5.2:5140/rtp/239.10.0.124:5140
+
+#EXTINF:-1 tvg-id="华数5" tvg-name="华数5" group-title="华数",华数5
+http://192.168.5.2:5140/rtp/239.10.0.125:5140
+
+#EXTINF:-1 tvg-id="华数6" tvg-name="华数6" group-title="华数",华数6
+http://192.168.5.2:5140/rtp/239.10.0.126:5140
+
+#EXTINF:-1 tvg-id="华数7" tvg-name="华数7" group-title="华数",华数7
+http://192.168.5.2:5140/rtp/239.10.0.127:5140
+
+#EXTINF:-1 tvg-id="华数8" tvg-name="华数8" group-title="华数",华数8
+http://192.168.5.2:5140/rtp/239.10.0.132:5140
+
+#EXTINF:-1 tvg-id="华数9" tvg-name="华数9" group-title="华数",华数9
+http://192.168.5.2:5140/rtp/239.10.0.133:5140
+
+#EXTINF:-1 tvg-id="华数10" tvg-name="华数10" group-title="华数",华数10
+http://192.168.5.2:5140/rtp/239.10.0.153:5140
+
+#EXTINF:-1 tvg-id="华数11" tvg-name="华数11" group-title="华数",华数11
+http://192.168.5.2:5140/rtp/239.10.0.156:5140
+
+#EXTINF:-1 tvg-id="华数12" tvg-name="华数12" group-title="华数",华数12
+http://192.168.5.2:5140/rtp/239.10.0.163:5140
+
+#EXTINF:-1 tvg-id="华数13" tvg-name="华数13" group-title="华数",华数13
+http://192.168.5.2:5140/rtp/239.10.0.164:5140
+
+#EXTINF:-1 tvg-id="咪视界4K-1" tvg-name="咪视界4K-1" group-title="咪视界",咪视界4K-1
+http://192.168.5.2:5140/rtp/239.11.0.93:5140
+
+#EXTINF:-1 tvg-id="咪视界4K-2" tvg-name="咪视界4K-2" group-title="咪视界",咪视界4K-2
+http://192.168.5.2:5140/rtp/239.10.0.240:5140
+
+#EXTM3U
+#EXTINF:-1 tvg-id="咪视界1" tvg-name="咪视界1" group-title="咪视界",咪视界1
+http://192.168.5.2:5140/rtp/239.10.0.17:5140
+
+#EXTINF:-1 tvg-id="咪视界2" tvg-name="咪视界2" group-title="咪视界",咪视界2
+http://192.168.5.2:5140/rtp/239.10.0.18:5140
+
+#EXTINF:-1 tvg-id="咪视界3" tvg-name="咪视界3" group-title="咪视界",咪视界3
+http://192.168.5.2:5140/rtp/239.10.0.19:5140
+
+#EXTINF:-1 tvg-id="咪视界4" tvg-name="咪视界4" group-title="咪视界",咪视界4
+http://192.168.5.2:5140/rtp/239.10.0.20:5140
+
+#EXTINF:-1 tvg-id="咪视界5" tvg-name="咪视界5" group-title="咪视界",咪视界5
+http://192.168.5.2:5140/rtp/239.10.0.21:5140
+
+#EXTINF:-1 tvg-id="咪视界6" tvg-name="咪视界6" group-title="咪视界",咪视界6
+http://192.168.5.2:5140/rtp/239.10.0.22:5140
+
+#EXTINF:-1 tvg-id="咪视界7" tvg-name="咪视界7" group-title="咪视界",咪视界7
+http://192.168.5.2:5140/rtp/239.10.0.23:5140
+
+#EXTINF:-1 tvg-id="咪视界8" tvg-name="咪视界8" group-title="咪视界",咪视界8
+http://192.168.5.2:5140/rtp/239.10.0.24:5140
+
+#EXTINF:-1 tvg-id="咪视界9" tvg-name="咪视界9" group-title="咪视界",咪视界9
+http://192.168.5.2:5140/rtp/239.10.0.25:5140
+
+#EXTINF:-1 tvg-id="咪视界10" tvg-name="咪视界10" group-title="咪视界",咪视界10
+http://192.168.5.2:5140/rtp/239.10.0.26:5140
+
+#EXTINF:-1 tvg-id="咪视界11" tvg-name="咪视界11" group-title="咪视界",咪视界11
+http://192.168.5.2:5140/rtp/239.10.0.27:5140
+
+#EXTINF:-1 tvg-id="咪视界12" tvg-name="咪视界12" group-title="咪视界",咪视界12
+http://192.168.5.2:5140/rtp/239.10.0.28:5140
+
+#EXTINF:-1 tvg-id="咪视界13" tvg-name="咪视界13" group-title="咪视界",咪视界13
+http://192.168.5.2:5140/rtp/239.10.0.41:5140
+
+#EXTINF:-1 tvg-id="咪视界14" tvg-name="咪视界14" group-title="咪视界",咪视界14
+http://192.168.5.2:5140/rtp/239.10.0.42:5140
+
+#EXTINF:-1 tvg-id="咪视界15" tvg-name="咪视界15" group-title="咪视界",咪视界15
+http://192.168.5.2:5140/rtp/239.10.0.43:5140
+
+#EXTINF:-1 tvg-id="咪视界16" tvg-name="咪视界16" group-title="咪视界",咪视界16
+http://192.168.5.2:5140/rtp/239.10.0.44:5140
+
+#EXTINF:-1 tvg-id="咪视界17" tvg-name="咪视界17" group-title="咪视界",咪视界17
+http://192.168.5.2:5140/rtp/239.10.0.45:5140
+
+#EXTINF:-1 tvg-id="咪视界18" tvg-name="咪视界18" group-title="咪视界",咪视界18
+http://192.168.5.2:5140/rtp/239.10.0.136:5140
+
+#EXTINF:-1 tvg-id="咪视界19" tvg-name="咪视界19" group-title="咪视界",咪视界19
+http://192.168.5.2:5140/rtp/239.10.0.137:5140
+
+#EXTINF:-1 tvg-id="咪视界20" tvg-name="咪视界20" group-title="咪视界",咪视界20
+http://192.168.5.2:5140/rtp/239.10.0.138:5140
+
+#EXTINF:-1 tvg-id="咪视界21" tvg-name="咪视界21" group-title="咪视界",咪视界21
+http://192.168.5.2:5140/rtp/239.10.0.139:5140
+
+#EXTINF:-1 tvg-id="咪视界22" tvg-name="咪视界22" group-title="咪视界",咪视界22
+http://192.168.5.2:5140/rtp/239.10.0.140:5140
+
+#EXTINF:-1 tvg-id="咪视界23" tvg-name="咪视界23" group-title="咪视界",咪视界23
+http://192.168.5.2:5140/rtp/239.10.0.141:5140
+
+#EXTINF:-1 tvg-id="咪视界24" tvg-name="咪视界24" group-title="咪视界",咪视界24
+http://192.168.5.2:5140/rtp/239.10.0.142:5140
+
+#EXTINF:-1 tvg-id="咪视界25" tvg-name="咪视界25" group-title="咪视界",咪视界25
+http://192.168.5.2:5140/rtp/239.10.0.143:5140
+
+#EXTINF:-1 tvg-id="咪视界26" tvg-name="咪视界26" group-title="咪视界",咪视界26
+http://192.168.5.2:5140/rtp/239.10.0.144:5140
+
+#EXTINF:-1 tvg-id="咪视界27" tvg-name="咪视界27" group-title="咪视界",咪视界27
+http://192.168.5.2:5140/rtp/239.10.0.232:5140
+
+#EXTINF:-1 tvg-id="咪视界28" tvg-name="咪视界28" group-title="咪视界",咪视界28
+http://192.168.5.2:5140/rtp/239.10.0.233:5140
+
+#EXTINF:-1 tvg-id="咪视界29" tvg-name="咪视界29" group-title="咪视界",咪视界29
+http://192.168.5.2:5140/rtp/239.10.0.234:5140
+
+#EXTINF:-1 tvg-id="咪视界30" tvg-name="咪视界30" group-title="咪视界",咪视界30
+http://192.168.5.2:5140/rtp/239.10.0.235:5140
+
+#EXTINF:-1 tvg-id="咪视界31" tvg-name="咪视界31" group-title="咪视界",咪视界31
+http://192.168.5.2:5140/rtp/239.10.0.236:5140
+
+#EXTINF:-1 tvg-id="咪视界32" tvg-name="咪视界32" group-title="咪视界",咪视界32
+http://192.168.5.2:5140/rtp/239.11.0.92:5140
+
+#EXTINF:-1 tvg-id="咪视界33" tvg-name="咪视界33" group-title="咪视界",咪视界33
+http://192.168.5.2:5140/rtp/239.11.0.94:5140
 
 #EXTINF:-1 tvg-id="达州新闻" tvg-name="达州新闻" group-title="地市频道",达州新闻
 http://192.168.5.2:5140/rtp/239.10.0.54:5140
@@ -375,14 +560,8 @@ http://192.168.5.2:5140/rtp/239.10.0.59:5140
 #EXTINF:-1 tvg-id="广元综合" tvg-name="广元综合" group-title="地市频道",广元综合
 http://192.168.5.2:5140/rtp/239.10.0.60:5140
 
-#EXTINF:-1 tvg-id="广元文化" tvg-name="广元文化" group-title="地市频道",广元文化
-http://192.168.5.2:5140/rtp/239.10.0.61:5140
-
 #EXTINF:-1 tvg-id="乐山新闻" tvg-name="乐山新闻" group-title="地市频道",乐山新闻
 http://192.168.5.2:5140/rtp/239.10.0.62:5140
-
-#EXTINF:-1 tvg-id="乐山文旅" tvg-name="乐山文旅" group-title="地市频道",乐山文旅
-http://192.168.5.2:5140/rtp/239.10.0.63:5140
 
 #EXTINF:-1 tvg-id="凉山新闻综合" tvg-name="凉山新闻综合" group-title="地市频道",凉山新闻综合
 http://192.168.5.2:5140/rtp/239.10.0.64:5140
@@ -393,14 +572,8 @@ http://192.168.5.2:5140/rtp/239.10.0.65:5140
 #EXTINF:-1 tvg-id="眉山综合" tvg-name="眉山综合" group-title="地市频道",眉山综合
 http://192.168.5.2:5140/rtp/239.10.0.66:5140
 
-#EXTINF:-1 tvg-id="眉山公共" tvg-name="眉山公共" group-title="地市频道",眉山公共
-http://192.168.5.2:5140/rtp/239.10.0.67:5140
-
 #EXTINF:-1 tvg-id="南充综合" tvg-name="南充综合" group-title="地市频道",南充综合
 http://192.168.5.2:5140/rtp/239.10.0.68:5140
-
-#EXTINF:-1 tvg-id="南充科教" tvg-name="南充科教" group-title="地市频道",南充科教
-http://192.168.5.2:5140/rtp/239.10.0.70:5140
 
 #EXTINF:-1 tvg-id="内江综合" tvg-name="内江综合" group-title="地市频道",内江综合
 http://192.168.5.2:5140/rtp/239.10.0.71:5140
@@ -411,14 +584,8 @@ http://192.168.5.2:5140/rtp/239.10.0.73:5140
 #EXTINF:-1 tvg-id="攀枝花新闻" tvg-name="攀枝花新闻" group-title="地市频道",攀枝花新闻
 http://192.168.5.2:5140/rtp/239.10.0.74:5140
 
-#EXTINF:-1 tvg-id="攀枝花文旅" tvg-name="攀枝花文旅" group-title="地市频道",攀枝花文旅
-http://192.168.5.2:5140/rtp/239.10.0.75:5140
-
 #EXTINF:-1 tvg-id="遂宁综合" tvg-name="遂宁综合" group-title="地市频道",遂宁综合
 http://192.168.5.2:5140/rtp/239.10.0.76:5140
-
-#EXTINF:-1 tvg-id="遂宁文旅" tvg-name="遂宁文旅" group-title="地市频道",遂宁文旅
-http://192.168.5.2:5140/rtp/239.10.0.77:5140
 
 #EXTINF:-1 tvg-id="雅安新闻" tvg-name="雅安新闻" group-title="地市频道",雅安新闻
 http://192.168.5.2:5140/rtp/239.10.0.78:5140
@@ -443,9 +610,6 @@ http://192.168.5.2:5140/rtp/239.10.0.84:5140
 
 #EXTINF:-1 tvg-id="绵阳新闻" tvg-name="绵阳新闻" group-title="地市频道",绵阳新闻
 http://192.168.5.2:5140/rtp/239.10.0.96:5140
-
-#EXTINF:-1 tvg-id="绵阳科技" tvg-name="绵阳科技" group-title="地市频道",绵阳科技
-http://192.168.5.2:5140/rtp/239.10.0.98:5140
 
 #EXTINF:-1 tvg-id="康定综合" tvg-name="康定综合" group-title="地市频道",康定综合
 http://192.168.5.2:5140/rtp/239.10.0.30:5140

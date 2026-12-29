@@ -12,6 +12,51 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 import requests
 
 
+# 默认扫描组配置（命令行未指定扫描组时使用）
+# 每组格式: (起始地址, 结束地址, 端口列表/端口范围字符串)
+# 可直接在代码中增加多组，例如:
+# DEFAULT_SCAN_GROUPS = [
+#     ('239.0.0.1', '239.0.0.255', [5140]),
+#     ('239.1.0.1', '239.1.0.50', '5140-5145,6000'),
+# ]
+DEFAULT_SCAN_GROUPS = [
+    ('239.0.0.1', '239.0.0.255', [5140]),
+]
+
+
+def parse_ports(port_spec):
+    """解析端口列表或范围，如 '5140'、'5140,5142'、'5140-5145'"""
+    ports = set()
+    for part in str(port_spec).split(','):
+        part = part.strip()
+        if not part:
+            continue
+        if '-' in part:
+            start_str, end_str = part.split('-', 1)
+            start_port, end_port = int(start_str.strip()), int(end_str.strip())
+            if start_port > end_port:
+                raise ValueError(f'端口范围无效: {part}')
+            ports.update(range(start_port, end_port + 1))
+        else:
+            ports.add(int(part))
+    for port in ports:
+        if not (1 <= port <= 65535):
+            raise ValueError(f'端口超出范围: {port}')
+    return sorted(ports)
+
+
+def parse_group_spec(spec):
+    """解析扫描组 '起始IP-结束IP:端口范围'，单个IP/端口也可"""
+    if ':' not in spec:
+        raise ValueError(f'扫描组格式错误（应为 起始IP-结束IP:端口范围）: {spec}')
+    addr_part, port_part = spec.rsplit(':', 1)
+    if '-' in addr_part:
+        start_addr, end_addr = addr_part.split('-', 1)
+    else:
+        start_addr = end_addr = addr_part
+    return start_addr.strip(), end_addr.strip(), parse_ports(port_part)
+
+
 class MulticastStreamValidator:
     def __init__(self, base_url="http://192.168.5.2:5140/rtp/", timeout=8, max_workers=8):
         self.base_url = base_url.rstrip('/') + '/'
@@ -149,28 +194,44 @@ class MulticastStreamValidator:
             }
 
     def scan_range(self, start_addr, end_addr, ports=[5140], output_file=None):
+        """扫描单个地址范围（兼容旧接口）"""
+        return self.scan_ranges([(start_addr, end_addr, ports)], output_file)
+
+    def scan_ranges(self, scan_groups, output_file=None):
         """
-        扫描指定范围内的组播地址
+        扫描多组组播地址/端口范围
+        scan_groups: [(start_addr, end_addr, ports), ...]
         """
-        print(f"🎯 开始严格扫描组播地址范围: {start_addr} - {end_addr}")
+        print(f"🎯 开始严格扫描，共 {len(scan_groups)} 组配置")
         print(f"🌐 基础URL: {self.base_url}")
-        print(f"🔌 扫描端口: {ports}")
         print(f"⏱️  超时时间: {self.timeout}秒")
         print(f"👥 工作线程: {self.max_workers}")
         print("-" * 60)
 
-        # 生成要扫描的地址列表
+        # 生成要扫描的目标列表（跨组去重）
         targets = []
-        start_ip = ipaddress.IPv4Address(start_addr)
-        end_ip = ipaddress.IPv4Address(end_addr)
+        seen = set()
+        for idx, (start_addr, end_addr, ports) in enumerate(scan_groups, 1):
+            if isinstance(ports, str):
+                ports = parse_ports(ports)
+            else:
+                ports = list(ports)
+            start_ip = ipaddress.IPv4Address(start_addr)
+            end_ip = ipaddress.IPv4Address(end_addr)
+            if start_ip > end_ip:
+                raise ValueError(f'第 {idx} 组IP范围无效: {start_addr} > {end_addr}')
 
-        for ip_int in range(int(start_ip), int(end_ip) + 1):
-            ip_addr = str(ipaddress.IPv4Address(ip_int))
-            for port in ports:
-                targets.append((ip_addr, port))
+            print(f"📌 第 {idx} 组: {start_addr} - {end_addr} | 端口: {ports}")
+            for ip_int in range(int(start_ip), int(end_ip) + 1):
+                ip_addr = str(ipaddress.IPv4Address(ip_int))
+                for port in ports:
+                    target = (ip_addr, port)
+                    if target not in seen:
+                        seen.add(target)
+                        targets.append(target)
 
         total_targets = len(targets)
-        print(f"📋 总共需要扫描 {total_targets} 个目标")
+        print(f"📋 总共需要扫描 {total_targets} 个目标（已去重）")
 
         return self._scan_targets(targets, output_file)
 
@@ -314,16 +375,26 @@ class MulticastStreamValidator:
 
 
 def main():
-    parser = argparse.ArgumentParser(description='组播节目扫描器 - 严格验证版')
+    parser = argparse.ArgumentParser(
+        description='组播节目扫描器 - 严格验证版',
+        formatter_class=argparse.RawDescriptionHelpFormatter,
+        epilog='''扫描组示例:
+  -r "239.0.0.1-239.0.0.255:5140-5145"
+  -r "239.1.0.1-239.1.0.50:6000,6002" -r "239.2.0.1:7000"
+端口支持单个、逗号分隔与范围，如 5140,5142-5145
+也可直接修改代码中的 DEFAULT_SCAN_GROUPS 配置多组
+'''
+    )
 
     parser.add_argument('--base-url', default='http://192.168.5.2:5140/rtp/',
                         help='组播转单播的基础URL')
-    parser.add_argument('--start', default='239.0.0.1',
-                        help='起始组播地址')
-    parser.add_argument('--end', default='239.0.0.255',
-                        help='结束组播地址')
-    parser.add_argument('--ports', default='5140',
-                        help='要扫描的端口，多个端口用逗号分隔')
+    parser.add_argument('--start', help='起始组播地址（单组扫描）')
+    parser.add_argument('--end', help='结束组播地址（单组扫描）')
+    parser.add_argument('--ports',
+                        help='要扫描的端口，支持逗号分隔与范围，如 5140,5142-5145（单组扫描）')
+    parser.add_argument('-r', '--range', action='append', dest='ranges',
+                        metavar='START-END:PORTS',
+                        help='扫描组，格式 起始IP-结束IP:端口范围，可重复指定多组')
     parser.add_argument('--timeout', type=float, default=8,
                         help='请求超时时间（秒）')
     parser.add_argument('--workers', type=int, default=8,
@@ -331,9 +402,6 @@ def main():
     parser.add_argument('--output', help='输出文件路径', default='iptvscanner.txt')
 
     args = parser.parse_args()
-
-    # 解析端口
-    ports = [int(port.strip()) for port in args.ports.split(',')]
 
     # 创建扫描器
     scanner = MulticastStreamValidator(
@@ -344,11 +412,25 @@ def main():
 
     # 执行扫描
     try:
+        scan_groups = []
+        if args.start or args.end or args.ports:
+            scan_groups.append((
+                args.start or '239.0.0.1',
+                args.end or '239.0.0.255',
+                parse_ports(args.ports or '5140')
+            ))
+        if args.ranges:
+            scan_groups.extend(parse_group_spec(spec) for spec in args.ranges)
+        if not scan_groups:
+            scan_groups = [
+                (start, end,
+                 parse_ports(ports) if isinstance(ports, str) else list(ports))
+                for start, end, ports in DEFAULT_SCAN_GROUPS
+            ]
+
         print("🚀 启动严格组播流验证扫描器...")
-        results = scanner.scan_range(
-            start_addr=args.start,
-            end_addr=args.end,
-            ports=ports,
+        results = scanner.scan_ranges(
+            scan_groups=scan_groups,
             output_file=args.output
         )
 
